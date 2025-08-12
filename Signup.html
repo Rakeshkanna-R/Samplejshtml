@@ -1,0 +1,78 @@
+<!DOCTYPE >
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="Signup.css">
+        <title>Signup Page</title>
+    </head>
+    <body>
+       
+        <div class="cont">
+             <h1>Signup Page</h1>
+            <input type="text" class="in1" id="Firstname" placeholder="Enter your first name:"><br/>
+            <input type="text" class="in1" id="Lastname" placeholder="Enter your Last name:"><br/>
+            <input type="text" class="in1" id="username" placeholder="Enter your  Username:"><br/>
+            <input type="password" class="in1" id="passw" placeholder="password:"><br/>
+            <input type="text" class="in1" id="phone" placeholder="Enter your phone number:"><br/>
+            <input type="email" class="in1" id="email" placeholder="Enter your email:"><br/>
+            <button class="in2" onclick="validateform()">Sign Up</button>
+    </div>
+
+
+
+
+    <script>
+        function validateform(){
+        let Fname = document.getElementById("Firstname").value
+        let Lname = document.getElementById("Lastname").value
+        let uname = document.getElementById("username").value
+        let pass = document.getElementById("passw").value
+        let phonen = document.getElementById("phone").value
+        let emaili = document.getElementById("email").value
+
+       const nameRegex = /^[A-Za-z\s]{2,50}$/;
+       const usernameRegex = /^[a-zA-Z0-9._]{3,20}$/;
+       const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/;
+       const phoneRegex = /^[6-9]\d{9}$/;
+       const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[A-Za-z]{2,10}$/;
+
+
+
+
+        if(Fname == "" || Lname == "" || uname == "" || pass == "" || phonen == "" || emaili == ""){
+            alert("Please fill all the fields");
+            return;
+        }
+        if(!nameRegex.test(Fname)){
+            alert("First name must contain only letters and be at least 2 characters");
+            return;
+        }
+        if(!nameRegex.test(Lname)){
+           alert("Lirst name must contain only letters and be at least 2characters");
+            return;  
+        }
+        if(!usernameRegex.test(uname)){
+            alert("Letters, numbers, underscores, dots, 3-20 characters");
+            return;
+        }
+        if(!passwordRegex.test(pass)){
+            alert("At least 8 characters, one uppercase, one lowercase, one number, one special char");
+            return;
+        }
+        if(!phoneRegex.test(phonen)){
+            alert("Exactly 10 digits, starts with 6-9");
+            return;
+        }
+        if(!emailRegex.test(emaili)){
+            alert("Allows letters, numbers, dots, underscores, hyphens before @");
+            return;
+        }else{
+            alert("Form submitted successfully");
+            localStorage.setItem("username", uname);
+            localStorage.setItem("password", pass);
+            window.location.href = "Login.html";
+            
+        }
+    }
+    </script>
+    </body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<body>
+    <div class="con">
+        <input type="text" id="input" placeholder="Enter your username:"><br/>
+        <input type="password" id="password" placeholder="Enter your password:"><br/>
+        </div>
+     <button onclick="login()">Login</button>
+
+     <script>
+
+        function login(){
+            let username=document.getElementById("input").value;
+            let password=document.getElementById("password").value;
+            let SignupUsername = localStorage.getItem("username");
+            let SignupPassword = localStorage.getItem("password");
+        
+            
+
+            if( username == "" || password == ""){
+                alert("Please fill all the fields");
+            //  } else if(password.length>7){
+            //     alert("Password must be at least 8 characters long");
+            }else if(username == SignupUsername && password == SignupPassword){
+                alert("Login successful");
+            } else {
+                alert("Invalid username or password");
+            }
+
+            
+
+        }
+     </script>
+    
+</body>
+</html>

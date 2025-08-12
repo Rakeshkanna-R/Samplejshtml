@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <button onclick="inci()">+</button>
+        <h1 id="sample">-</h1>
+        <button onclick="deci()">-</button>
+
+
+        <h1 id="dis"></h1>
+        <button onclick="desp()">show</button></body><br>
+
+        <input type="text" id="input1" >
+        <input type ="text" id="input2">
+        <button onclick="addi()">Add</button>
+         <button onclick="subi()">sub</button>
+          <button onclick="multi()">mul</button>
+           <button onclick="divi()">div</button>
+            <button onclick="modi()">mod</button>
+             <button onclick="powi()">pow</button>
+        <h3 id="ans"></h3>
+
+
+        <script>
+
+            let a=10
+            let b=20.5
+            let c=true
+            let d="hello world"
+            console.log(a,b,c,d);
+
+            let m=30
+            let n=5
+            let add=m+n
+            console.log(add,"add");
+            let sub=m-n
+            console.log(sub,"sub");
+            let mul=m*n
+            console.log(mul,"mul");
+            let div=m/n
+            console.log(div,"div");
+            let mod=m%n
+            console.log(mod,"mod");
+            let pow=m**n
+            console.log(pow,"pow");   
+
+
+            // logical operator
+            // &&,||,!  
+            // comparison operator
+            // <,<=,>,>=,!=,=,==,===
+
+            let subject=[1,2,3,4,"rakesh",]
+            subject.push("hello")
+            console.log(subject);
+            subject.pop()
+            console.log(subject);
+            unshift=subject.unshift("hi")
+            console.log(subject);
+            subject.shift()
+            console.log(subject);
+            console.log(subject.length);
+            console.log(subject[4]);
+            subject[2]=99
+            console.log(subject);
+
+            let obj={si:1, name:"rakesh", age:25}
+            console.log(obj);
+            console.log(obj.name);
+            //console.log(obj[0]);
+                      //  let a=10
+                        if(a>0){
+                            console.log("a is positive");
+                        }else{
+                            console.log("a is negative");
+                        }
+                         if(a%2==0){
+                            console.log("a is even");
+                        }else{
+                            console.log("a is odd");
+                        }
+
+                        let z=0;
+                        if(z>0){
+                            console.log("z is positive");
+                        }else if(z<0){
+                            console.log("z is negative");
+                        }else{
+                            console.log("z is zero");
+                        }
+
+                        let p=19
+                        let o=25
+                        let q=12
+                        let r=27
+                        let s=29
+                        if(p>o && p>q && p>r && p>s){
+                            console.log("p is greatest");   
+                        }else if(o>p && o>q && o>r && o>s){
+                            console.log("o is greatest");
+                        }else if(q>p && q>o && q>r && q>s){
+                            console.log("q is greatest");   
+                        }else if(r>p && r>o && r>q && r>s){
+                            console.log("r is greatest");
+                        }else{
+                            console.log("s is greatest");   
+                        }
+                        let now=new Date()
+                        console.log(now);
+                        console.log(now.getFullYear());
+                        console.log(now.getMonth()+1);
+                        console.log(now.getDate());
+                        (now.setHours(12));
+                        console.log(now)
+                        console.log(now.getHours());
+
+                        // document.getElementById("sample").textContent="IM RAKESH"
+
+                        var count=0
+                        function inci(){
+                            count++
+                            document.getElementById("sample").textContent=count
+                            
+                        }
+                        function deci(){
+                             count--
+                            document.getElementById("sample").textContent=count
+                    
+                        }
+                        var todfay = new Date()
+
+                        function desp(){
+                            document.getElementById("dis").textContent=todfay
+
+                        }
+
+
+                        
+                        function addi(){
+                             let num1=document.getElementById("input1").value
+                        let num2=document.getElementById("input2").value
+                            let addition=parseInt(num1)+parseInt(num2)
+                            document.getElementById("ans").textContent=addition
+                             }
+                              function subi(){
+                             let num1=document.getElementById("input1").value
+                        let num2=document.getElementById("input2").value
+                            let sutraction=parseInt(num1)-parseInt(num2)
+                            document.getElementById("ans").textContent=sutraction
+                             }
+                              function multi(){
+                             let num1=document.getElementById("input1").value
+                        let num2=document.getElementById("input2").value
+                            let multiplication=parseInt(num1)*parseInt(num2)
+                            document.getElementById("ans").textContent=multiplication
+                             }
+                              function divi(){
+                             let num1=document.getElementById("input1").value
+                        let num2=document.getElementById("input2").value
+                            let division=parseInt(num1)/parseInt(num2)
+                            document.getElementById("ans").textContent=division
+                             }
+                              function modi(){
+                             let num1=document.getElementById("input1").value
+                        let num2=document.getElementById("input2").value
+                            let modulus=parseInt(num1)%parseInt(num2)
+                            document.getElementById("ans").textContent=modulus
+                             }
+                              function powi(){
+                             let num1=document.getElementById("input1").value
+                        let num2=document.getElementById("input2").value
+                            let power=parseInt(num1)**parseInt(num2)
+                            document.getElementById("ans").textContent=power
+                             }
+
+
+
+
+
+            </script>
+    </body>
+</html>
